@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Buse's little creative world — projects, interests and visual stories.">
+  <title>Buse — A Little Creative World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Buse, home">Buse <span>✳</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A personal portfolio · İzmir</p>
+        <h1>Hello, I’m <em>Buse.</em></h1>
+        <p class="hero-subtitle">Welcome to my little creative world.</p>
+        <p class="hero-description">A space for the things I make, the places I explore and the ideas I collect.</p>
+        <a class="primary-button" href="#explore">Explore my world <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="A photograph of a calm Aegean coastal inlet">
+        <img class="hero-photo" src="assets/little-boat.jpg" alt="" fetchpriority="high">
+        <div class="photo-note"><span>collecting little moments</span><b>♡</b></div>
+      </div>
+      <div class="hero-stamp" aria-hidden="true">stay curious<br>✳</div>
+    </section>
+
+    <section class="explore-strip" id="explore">
+      <div class="explore-intro"><span class="eyebrow">Start here</span><h2>What would you<br>like to explore?</h2></div>
+      <div class="explore-options" role="group" aria-label="Choose what to explore">
+        <button class="explore-choice active" data-interest="projects"><span class="choice-icon">▧</span>My projects</button>
+        <button class="explore-choice" data-interest="interests"><span class="choice-icon">✿</span>My interests</button>
+        <button class="explore-choice" data-interest="gallery"><span class="choice-icon">▧</span>My gallery</button>
+        <button class="explore-choice" data-interest="about"><span class="choice-icon">♡</span>About me</button>
+      </div>
+      <p class="interaction-reply" id="interaction-reply" aria-live="polite">Let’s begin with the things I’ve created.</p>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-visual">
+        <img class="portrait-photo" src="assets/portrait-buse.jpg" alt="Buse by the seaside" loading="lazy">
+        <span class="scribble" aria-hidden="true">♡</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">A little introduction</p>
+        <h2>About me</h2>
+        <p>I’m Buse, a New Media and Communication student interested in visual storytelling, digital experiences and creative ideas. I enjoy discovering new places, taking photographs and turning inspiration into meaningful work.</p>
+        <p class="about-extra" hidden>I see creativity as a way of observing the world, asking questions and connecting different ideas. This website brings together selected projects and small things that inspire me.</p>
+        <button class="text-button" id="read-more" aria-expanded="false">Read more <span>→</span></button>
+      </div>
+      <aside class="interests-panel" id="interests">
+        <p class="eyebrow">Things I enjoy</p><h3>My interests</h3>
+        <ul>
+          <li><span>◎</span> Photography</li><li><span>⌁</span> Travel & nature</li><li><span>▣</span> Interactive media</li><li><span>✎</span> Design & storytelling</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="projects-section section-wrap" id="projects">
+      <div class="section-heading">
+        <div><p class="eyebrow">A selection of my work</p><h2>My projects</h2></div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter-button active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" data-filter="interactive" aria-pressed="false">Interactive</button>
+          
+        </div>
+      </div>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card" data-category="interactive">
+          <a class="project-image" href="https://buseist.github.io/hidden-reservoir/" target="_blank" rel="noreferrer" aria-label="Open Hidden Reservoir">
+            <img src="assets/hidden-reservoir.png" alt="Hidden Reservoir feedback experiment interface" loading="lazy"><span>01 / Interactive feedback experiment</span>
+          </a>
+          <div class="project-meta"><div><h3>Hidden Reservoir</h3><p>An interactive experiment about feedback, timing and decision-making.</p></div><a class="card-arrow" href="https://buseist.github.io/hidden-reservoir/" target="_blank" rel="noreferrer" aria-label="Visit Hidden Reservoir">↗</a></div>
+        </article>
+        <article class="project-card" data-category="interactive">
+          <a class="project-image" href="https://buseist.github.io/ghost-sentinel/" target="_blank" rel="noreferrer" aria-label="Open Ghost Sentinel">
+            <img src="assets/ghost-sentinel.png" alt="Ghost Sentinel interactive game screenshot" loading="lazy"><span>02 / Interactive game</span>
+          </a>
+          <div class="project-meta"><div><h3>Ghost Sentinel</h3><p>An interactive game where a ghost retraces the player's path after a delay.</p></div><a class="card-arrow" href="https://buseist.github.io/ghost-sentinel/" target="_blank" rel="noreferrer" aria-label="Visit Ghost Sentinel">↗</a></div>
+        </article>
+        <article class="project-card" data-category="interactive">
+          <a class="project-image" href="https://buseist.github.io/give-and-grow/" target="_blank" rel="noreferrer" aria-label="Open Give and Grow">
+            <img src="assets/give-and-grow.png" alt="Give and Grow interactive plant experience screenshot" loading="lazy"><span>03 / Interactive experience</span>
+          </a>
+          <div class="project-meta"><div><h3>Give &amp; Grow</h3><p>A responsive plant experience exploring care, attention and reciprocity.</p></div><a class="card-arrow" href="https://buseist.github.io/give-and-grow/" target="_blank" rel="noreferrer" aria-label="Visit Give and Grow">↗</a></div>
+        </article>
+
+      </div>
+      <p class="small-note">Selected interactive projects. Open any project to explore the live experience.</p>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-wrap gallery-inner">
+        <div class="gallery-heading"><p class="eyebrow">A visual diary</p><h2>My gallery</h2><p>Little details, places and moments worth keeping.</p></div>
+        <div class="gallery-grid">
+          <a class="gallery-tile tile-large" href="assets/coast-rocks.jpg"><img src="assets/coast-rocks.jpg" alt="Rocky Aegean coastline beneath a blue sky" loading="lazy"><span>coastlines</span></a>
+          <a class="gallery-tile" href="assets/flamingos-1.jpg"><img src="assets/flamingos-1.jpg" alt="Flamingos by the water" loading="lazy"><span>little discoveries</span></a>
+          <a class="gallery-tile" href="assets/little-boat.jpg"><img src="assets/little-boat.jpg" alt="A small boat in a quiet blue inlet" loading="lazy"><span>quiet places</span></a>
+          <a class="gallery-tile" href="assets/cable-car.jpg"><img src="assets/cable-car.jpg" alt="Cable car above the coast" loading="lazy"><span>from above</span></a>
+          <a class="gallery-tile tile-large" href="assets/blue-hour-harbor.jpg"><img src="assets/blue-hour-harbor.jpg" alt="Harbor at blue hour" loading="lazy"><span>blue hours</span></a>
+          <a class="gallery-tile" href="assets/sunset-garden.jpg"><img src="assets/sunset-garden.jpg" alt="Golden sunset framed by trees" loading="lazy"><span>golden hours</span></a>
+          <a class="gallery-tile" href="assets/sunset-rocks.jpg"><img src="assets/sunset-rocks.jpg" alt="Sunset over the rocky shore" loading="lazy"><span>slow evenings</span></a>
+          <a class="gallery-tile" href="assets/marina-night.jpg"><img src="assets/marina-night.jpg" alt="Sailboats reflected in the marina at night" loading="lazy"><span>after dark</span></a>
+          <a class="gallery-tile" href="assets/flamingos-2.jpg"><img src="assets/flamingos-2.jpg" alt="Flamingos in flight" loading="lazy"><span>in motion</span></a>
+          <a class="gallery-tile" href="assets/coastal-view.jpg"><img src="assets/coastal-view.jpg" alt="Coastal landscape at sunset" loading="lazy"><span>open horizons</span></a>
+          <a class="gallery-tile" href="assets/golden-sunset.jpg"><img src="assets/golden-sunset.jpg" alt="Orange sunset reflected on the sea" loading="lazy"><span>sunset diary</span></a>
+          <a class="gallery-tile" href="assets/sunset-drive.jpg"><img src="assets/sunset-drive.jpg" alt="Pastel sunset over the sea" loading="lazy"><span>on the way</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <div><p class="eyebrow">Have a thought or an idea?</p><h2>Let’s keep in touch.</h2><p>I’d love to hear from you.</p></div>
+        <div class="contact-links">
+          <a href="mailto:buseistanbulluoglu@hotmail.com"><span>✉</span>buseistanbulluoglu@hotmail.com</a>
+          <a href="https://github.com/buseist" target="_blank" rel="noreferrer"><span>⌘</span>GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year">2026</span> Buse. All rights reserved.</span>
+    <div><a href="#contact">Credits</a><a href="#home">Back to top ↑</a></div>
+  </footer>
+
+  <div class="gallery-lightbox" id="gallery-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo gallery viewer">
+    <button class="lightbox-close" type="button" aria-label="Close gallery">×</button>
+    <button class="lightbox-home" type="button" aria-label="Return to home">⌂ <span>Home</span></button>
+    <button class="lightbox-prev" type="button" aria-label="Previous photo">‹</button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-image" src="" alt="">
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-next" type="button" aria-label="Next photo">›</button>
+    <div class="lightbox-count" aria-live="polite"></div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
