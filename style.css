@@ -98,3 +98,18 @@ body.lightbox-open{overflow:hidden}
 
 /* Explore shortcuts align with the actual portfolio sections */
 #about, #projects, #interests, #gallery { scroll-margin-top: 88px; }
+
+/* Append to the bottom of style.css */
+.projects-intro{max-width:390px;color:#61788a;font-size:.88rem;margin:0}
+.project-visual{aspect-ratio:16/10;height:auto;min-height:175px;padding:18px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:7px;color:#fff;isolation:isolate}
+.project-visual:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.96}
+.project-visual:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#142f45b8);z-index:-1}
+.project-visual strong{font:500 clamp(1.7rem,3vw,2.5rem)/.98 var(--serif);letter-spacing:-.035em;text-shadow:0 2px 14px #17334b55}
+.project-visual .visual-index{position:absolute;top:15px;left:16px;background:#ffffff25;border:1px solid #ffffff55;padding:5px 9px;border-radius:20px;font-size:.61rem;letter-spacing:.12em}
+.project-visual .visual-caption{font-size:.68rem;letter-spacing:.04em;text-transform:none}
+.visual-feedback:before{background:radial-gradient(circle at 75% 28%,#d8f1f0 0 5%,transparent 5.5%),repeating-linear-gradient(90deg,transparent 0 22px,#ffffff1b 23px 24px),linear-gradient(135deg,#315c78,#6f9fbe 55%,#b7d6df)}
+.visual-reciprocity:before{background:radial-gradient(ellipse at 50% 35%,#dceef4 0 8%,transparent 8.5%),radial-gradient(circle at 72% 45%,#b9d8e5 0 5%,transparent 5.5%),linear-gradient(135deg,#547b8e,#a9c9d5 58%,#dceaf3)}
+.visual-agency:before{background:radial-gradient(circle at 72% 30%,#f4e5c9 0 7%,transparent 7.5%),repeating-linear-gradient(45deg,#ffffff13 0 2px,transparent 2px 20px),linear-gradient(135deg,#476b80,#89aabd 60%,#d5e5e9)}
+.visual-temporality:before{background:radial-gradient(circle at 75% 30%,#e9e1f2 0 7%,transparent 7.5%),linear-gradient(135deg,#283d5a,#637c9d 58%,#b7c9d8)}
+.visual-assets:before{background:radial-gradient(ellipse at 70% 35%,#f3dfb2 0 8%,transparent 8.5%),linear-gradient(145deg,#4c806f,#9dbb9b 56%,#d8e5c8)}
+@media(max-width:600px){.projects-intro{max-width:none}.project-visual{min-height:190px}}
